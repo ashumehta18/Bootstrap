@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Alerts</h1>
+    <p class="alert alert-success">SUCCESS <a href="#" class="alert-link">You won!</a></p><br>
+    <!-- to  link a page / webpage or something on alert message we directly use alert-link-->
+     <!-- alert is the base class of alert thats always included  -->
+    <p class="alert alert-warning">WARNING</p><br>
+    <p class="alert alert-danger">DANGER</p><br>
+    <p class="alert alert-info">INFO</p><br>
+    <p class="alert alert-primary">PRIMARY</p><br>
+     <p class="alert alert-secondary">SECONDARY</p><br>
+      <p class="alert alert-dark">DARK</p><br>
+       <p class="alert alert-light">LIGHT</p><br>
+
+       <!-- closing alerts  -->
+        <!-- close class and dismissible are used together to close a alert but i am not able to close this still -->
+        <div class="alert alert-dismissible alert-info ">
+                <a href="#" class="close" data-dismiss="alert" aria-label="close"> &times;</a> 
+                <!-- &times; = display cross icon [] -->
+            close</div>
+
+            <div class="alert">
+                alerts are ending here 
+            </div>
+       <!-- animated alerts  -->
+        <!-- fade in used to fade out the alert when we are done  its shown when clicked on cross sign -->
+    <div class="alert  alert-dark alert-dismissible fade in ">
+                <a href="#" class="close" data-dismiss="alert" aria-label="close"> &times;</a> 
+            close</div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</html>
